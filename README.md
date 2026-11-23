@@ -9,7 +9,7 @@ Software developer from Armenia. I build games and interactive 3D in **Unity / C
 | Project | What it is | Stack |
 |---|---|---|
 | [Voltage Metamorphosis](https://github.com/melvard/voltage-metamorphosis) | 3D sandbox game: learn computer architecture by wiring circuits, from logic gates to ALUs and RAM | Unity, C# |
-| [Climate drivers in Armenia](https://github.com/melvard/climate_drivers_in_armenia) | ML study of climate variability and extremes from ERA5 reanalysis data (UFAR × IIAP) | Python, Jupyter, scikit-learn |
+| [Climate drivers in Armenia](https://github.com/melvard/climate_drivers_in_armenia) | ML study of climate variability and extremes over Armenia (UFAR × IIAP): cached ERA5 downloader (cdsapi → NetCDF → xarray), PCA of climate variables, k-means clustering of wind patterns, multivariate regression | Python, xarray, Jupyter, scikit-learn |
 | [Unit Merge](https://github.com/melvard/HyperCasual_UnityGame_UnitMerge_) | Hyper-casual merge game with save/load, adaptive UI and level progress | Unity, C# |
 
 **Tools I use**
