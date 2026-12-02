@@ -3,7 +3,7 @@
 Software developer from Armenia. I build games and interactive 3D in **Unity / C#**, web apps in **JavaScript / TypeScript**, and data projects in **Python**.
 
 **What I'm working on now**
-- 🚗 **[easyprava](https://easyprava.pages.dev)**: a driving-theory exam trainer (PWA). Smart practice, timed mock exams, a pass-probability estimate, a 3D rule-scene player built on three.js, and a game layer with XP and daily quests. Built with vanilla JS, Supabase and Cloudflare Pages.
+- 🚗 **[easyprava](https://meta-town.easyprava.pages.dev)**: a driving-theory exam trainer (PWA). Smart practice, timed mock exams, a pass-probability estimate, a 3D rule-scene player built on three.js, and a game layer with XP and daily quests. Built with vanilla JS, Supabase and Cloudflare Pages.
 
 **Featured projects**
 | Project | What it is | Stack |
